@@ -77,12 +77,12 @@ SUBLINE = ("186 drones over Ukraine \u00b7 COP31 ends with no deal \u00b7 "
            "Iran's radar claim denied by Bahrain")
 
 NUMBERS = [
-    ("186", "drones fired at Ukraine overnight"),
-    ("161", "downed or suppressed by air defence"),
-    ("35%", "electricity goal for 2035, kept"),
-    ("$120bn", "adaptation target dropped"),
-    ("720/9", "India's record Test total in NZ"),
-    ("50", "Wembanyama points, 19 rebounds"),
+    ("186", "drones launched at Ukraine in the night"),
+    ("161", "brought down by air defences"),
+    ("35%", "2035 power-share goal, kept in the draft"),
+    ("$120bn", "adaptation fund target dropped"),
+    ("720/9", "record Test total for India in NZ"),
+    ("50", "points and 19 rebounds for Wembanyama"),
 ]
 
 REGIONS = [
@@ -96,12 +96,12 @@ REGIONS = [
 ]
 
 TIMELINE = [
-    ("01:00", "HK polls open"),
-    ("03:00", "Objections close"),
-    ("05:11", "Hamas seeks talks"),
-    ("05:30", "Verstappen wins"),
-    ("06:00", "COP31 approval due"),
-    ("07:30", "Approval slips again"),
+    ("01:00", "Polls open in HK"),
+    ("03:00", "Objections filed"),
+    ("05:11", "Hamas wants talks"),
+    ("05:30", "Verstappen seals it"),
+    ("06:00", "COP31 vote is due"),
+    ("07:30", "Approval slips"),
 ]
 
 # tag shown on the illustration, place, topic, certainty, headline, deck
@@ -121,88 +121,88 @@ LEADS = [
     dict(n=3, tag="CLAIM VS DENIAL", place="MANAMA, BAHRAIN",
          topic="IRAN", cert="CLAIM",
          head="Iran says it hit two US radars; Bahrain says no",
-         deck="The IRGC says it destroyed two Patriot radars on Saturday night. "
-              "Bahrain answered: the target was a civilian site \u2014 a fire, "
-              "no injuries."),
+         deck="Two Patriot radars destroyed Saturday night, the IRGC says. "
+              "Bahrain: a civilian site was hit \u2014 a fire, no injuries. "
+              "(Khaleej Times)"),
 ]
 
 MEDIUM = [
     dict(n=4, tag="836 CANDIDATES", place="HONG KONG", topic="ELECTION",
-         head="Hong Kong votes for its Election Committee",
-         deck="836 candidates, 723 seats, 5,700 voters. (SCMP)"),
+         head="Hong Kong picks its Election Committee",
+         deck="836 candidates chase 723 seats; 5,700 vote. (SCMP)"),
     dict(n=5, tag="720/9 DECLARED", place="WELLINGTON", topic="CRICKET",
          head="India post a record 720/9 in New Zealand",
-         deck="Rahul 136, Pant 128, Gill 98; hosts 11/2. (ESPN)"),
+         deck="Rahul 136, Pant 128, Gill 98; NZ 11/2. (ESPN)"),
     dict(n=6, tag="VERSTAPPEN WINS", place="LAS VEGAS", topic="FORMULA 1",
-         head="Verstappen wins the Las Vegas Grand Prix",
-         deck="From pole in 1:37.694; Norris +0.639. (FIA)"),
+         head="Verstappen wins in Las Vegas",
+         deck="Pole in 1:37.694; Norris 0.639 back. (FIA)"),
     dict(n=7, tag="50 POINTS", place="SAN ANTONIO", topic="NBA",
          head="Wembanyama's 50 powers Spurs past Pelicans",
-         deck="50 pts, 19 rebounds, 5 blocks; 114\u201391. (Reuters)"),
+         deck="50 points, 19 boards, 5 blocks; 114\u201391. (Reuters)"),
     dict(n=8, tag="SHIP ABLAZE", place="GULF OF FINLAND", topic="SEA",
-         head="Russian cargo ship Sparta II burns on",
-         deck="Hit by drones Saturday; Finland leads rescue. (Reuters)"),
+         head="Fire still rages on cargo ship Sparta II",
+         deck="Hit Saturday; Finland runs the rescue. (Reuters)"),
     dict(n=9, tag="POWER CUTS", place="TEHRAN, IRAN", topic="ENERGY",
          head="Iran starts rationing power as war damage bites",
-         deck="Rolling cuts up to two hours a day. (Wires)"),
+         deck="Power off in turns, up to two hours daily. (Wires)"),
 ]
 
 SMALL = [
     dict(n=10, tag="IN INTENSIVE CARE", place="BRAS\u00cdLIA, BRAZIL",
          topic="HEALTH",
          head="Bolsonaro in intensive care after bowel blockage",
-         deck="Bowel obstruction, stable; surgery possible. (Reuters)"),
+         deck="Bowel blockage; stable, surgery possible. (Reuters)"),
     dict(n=11, tag="FBI PROBE", place="WASHINGTON", topic="CYBER",
          head="FBI investigates hack of its crime database",
-         deck="Washington State pauses gun-dealer checks. (AP)"),
+         deck="Gun-dealer checks paused in Washington State. (AP)"),
     dict(n=12, tag="FLIGHTS GROUNDED", place="BRUSSELS", topic="TRAVEL",
-         head="Belgian controllers to join Monday's strike",
-         deck="Most flights grounded 07:00\u201321:00. (Wires)"),
+         head="Belgian air controllers back Monday's strike",
+         deck="Flights mostly grounded 07:00\u201321:00. (Wires)"),
     dict(n=13, tag="TOLL AT 19", place="MANIPUR, INDIA", topic="POISONING",
          head="Manipur toxic-liquor toll reaches 19",
-         deck="600 in hospital, six held; toll up from 16. (Xinhua)"),
+         deck="600 in hospital, six arrested; toll was 16. (Xinhua)"),
     dict(n=14, tag="3 DEAD, 36 MISSING", place="CIKANDE, INDONESIA", topic="FIRE",
          head="Three dead, 36 missing in Cikande factory fire",
-         deck="Blaze tore through the Banten plant. (DetikNews)"),
+         deck="Fire ripped through the Banten plant. (DetikNews)"),
     dict(n=15, tag="1 DEAD, 16 HURT", place="JUN\u00cdN, PERU", topic="QUAKE TOLL",
-         head="Peru quake toll: one dead, 16 hurt",
-         deck="170 homes damaged in Jun\u00edn; count completed. (Reuters)"),
+         head="Peru quake toll now one dead, 16 hurt",
+         deck="170 homes damaged in Jun\u00edn; toll now final. (Reuters)"),
 ]
 
 # (number, region, one-line brief, source) — each a Sunday item
 BRIEFS = [
-    (16, "Europe", "Estonia to shut five crossings 1 Dec after sabotage bid", "Reuters"),
-    (17, "Europe", "Denmark expels Russian attach\u00e9 over alleged plot", "Guardian"),
-    (18, "Asia-Pacific", "Nepal PM Shah lands in Delhi; meets Modi Monday", "IANS"),
-    (19, "Asia-Pacific", "Chinese bomber turns back 170 km from Manila", "AP"),
-    (20, "Asia-Pacific", "Philippines M5.9 quake, 898 km deep, off Palawan", "EMSC"),
-    (21, "Asia-Pacific", "Japan poll: record 52% feel friendly to South Korea", "Yonhap"),
-    (22, "Asia-Pacific", "Taiwan live-fire drill on Kinmen", "CNA"),
-    (23, "Africa", "Somalia expels UAE's ambassador, recalls its envoy", "Wires"),
-    (24, "Africa", "Sudan: RSF accused of killing civilians, incl. 3 children", "Wires"),
-    (25, "Africa", "Kenya discharges its last Ebola patient", "Wires"),
-    (26, "Oceania", "Marles rejects US report on AUKUS subs", "ABC"),
-    (27, "Oceania", "Melbourne: 70 years since the 1956 Olympics opened", "ABC"),
-    (28, "Oceania", "Cummins keeps Australia's Test captaincy", "Wires"),
-    (29, "Americas", "Trump seeks 'permanent' Iran deal; Doha mediates", "Al Jazeera"),
-    (30, "Middle East", "Eisenkot invites Likud to coalition talks", "Straits Times"),
-    (31, "Americas", "Nvidia faces SEC accounting probe, say reports", "Reports"),
-    (32, "Middle East", "Hamas seeks urgent mediator talks", "Al Jazeera"),
-    (33, "World", "Bitcoin back above $60,000 after Saturday flush", "Market data"),
-    (34, "World", "Gold holds near $3,553", "Reuters"),
-    (35, "Europe", "FORECAST: ATP final, Turin: Zverev v Alcaraz, 17:00 GMT", "Forecast"),
+    (16, "Europe", "Denmark throws out a Russian attach\u00e9", "Guardian"),
+    (17, "Europe", "Zverev v Alcaraz, Turin ATP final, 17:00 GMT", "Forecast"),
+    (18, "Asia-Pacific", "Japanese warmth to South Korea hits record 52%", "Yonhap"),
+    (19, "Asia-Pacific", "Cambodia reports its first mpox case in 30 months", "Xinhua"),
+    (20, "Asia-Pacific", "M5.9 quake strikes 898 km deep off Palawan", "EMSC"),
+    (21, "Asia-Pacific", "Nepal's PM Shah reaches Delhi; Modi meeting on Monday", "IANS"),
+    (22, "Asia-Pacific", "Taiwan holds a live-fire drill on Kinmen", "CNA"),
+    (23, "Africa", "Kenya sends home its last Ebola patient", "Wires"),
+    (24, "Africa", "Sudan's RSF blamed for killing civilians, among them 3 children", "Wires"),
+    (25, "Africa", "Somalia expels the UAE ambassador and recalls its envoy", "Wires"),
+    (26, "Oceania", "Cummins stays on as Australia's Test captain", "Wires"),
+    (27, "Oceania", "Marles dismisses a US report on AUKUS submarines", "ABC"),
+    (28, "Oceania", "Melbourne marks 70 years since the 1956 Olympics began", "ABC"),
+    (29, "Americas", "Nvidia faces an SEC accounting inquiry, reports say", "Reports"),
+    (30, "Middle East", "Hamas calls for urgent talks with mediators", "Al Jazeera"),
+    (31, "Americas", "Trump wants a 'permanent' Iran deal; Doha is mediating", "Al Jazeera"),
+    (32, "Middle East", "Eisenkot asks Likud to join coalition talks", "Straits Times"),
+    (33, "World", "Gold stays near $3,553", "Reuters"),
+    (34, "World", "Bitcoin back over $60,000 after Saturday's slide", "Market data"),
+    (35, "Europe", "Estonia shuts five crossings on 1 Dec after sabotage bid", "Reuters"),
     (36, "Europe", "Liverpool v Man Utd, 16:30 GMT \u2014 Pochettino debut", "Forecast"),
 ]
 
-DATE_CHECK = ("DATE CHECK \u2014 Left out on purpose, first reported before "
-              "Sunday: the 400-drone, 110-missile barrage (Thu 19\u2013Fri 20 Nov) "
-              "\u00b7 the 148-drone night and the Kryvyi Rih double-tap "
-              "(Fri 20\u2013Sat 21) \u00b7 \u2018El Chapo Isidro\u2019 captured (Fri) "
-              "\u00b7 Bayelsa boat, 24 dead (Fri) \u00b7 Gaza aid-van strike (Sat) "
-              "\u00b7 BepiColombo\u2019s Mercury burn (Sat) \u00b7 Taiwan\u2019s "
-              "short-selling ban, dated 23 Nov \u00b7 Voyager 1\u2019s one-light-day "
-              "mark (before Thu). Tonight\u2019s real count: 186 drones, at the "
-              "top of this page.")
+DATE_CHECK = ("DATE CHECK \u2014 Kept off this page because they were first "
+              "reported before Sunday: the 400-drone, 110-missile barrage "
+              "(Thu 19\u2013Fri 20) \u00b7 the 148-drone night and Kryvyi Rih "
+              "double-tap (Fri 20\u2013Sat 21) \u00b7 \u2018El Chapo Isidro\u2019 "
+              "captured (Fri) \u00b7 Bayelsa boat, 24 dead (Fri) \u00b7 Gaza "
+              "aid-van strike (Sat) \u00b7 BepiColombo\u2019s Mercury burn (Sat) "
+              "\u00b7 Taiwan\u2019s short-selling ban, dated 23 Nov \u00b7 Voyager 1\u2019s "
+              "one-light-day mark (before Thu). Tonight\u2019s true count: 186 "
+              "drones, at the top of this page.")
 
 SOURCES = ("Sources: Reuters, BBC, AP, Al Jazeera, The Guardian, Kyiv Post, "
            "SCMP, ESPNcricinfo, DetikNews and the wires named with each story. "
@@ -287,9 +287,9 @@ def illo_drones(d, x, y, w, h):
 
 def illo_summit(d, x, y, w, h):
     d.rectangle([x, y, x + w, y + h], fill=(214, 232, 214))
-    d.ellipse([x + w * 0.06, y - h * 0.35, x + w * 0.34, y + h * 0.45],
+    d.ellipse([x + w * 0.06, y + h * 0.02, x + w * 0.34, y + h * 0.45],
               fill=(43, 140, 110))
-    d.ellipse([x + w * 0.12, y - h * 0.2, x + w * 0.2, y + h * 0.02],
+    d.ellipse([x + w * 0.12, y + h * 0.08, x + w * 0.2, y + h * 0.28],
               fill=(120, 190, 130))
     d.rectangle([x, y + h * 0.62, x + w, y + h * 0.78], fill=(122, 82, 52))
     d.rectangle([x, y + h * 0.78, x + w, y + h], fill=(96, 62, 38))
@@ -345,10 +345,17 @@ def illo_cricket(d, x, y, w, h):
     for i in range(3):
         sx = x + w * (0.2 + i * 0.04)
         d.line([sx, y + h * 0.36, sx, y + h * 0.56], fill=(255, 220, 90), width=2)
-    d.ellipse([x + w * 0.68, y + h * 0.55, x + w * 0.78, y + h * 0.68],
+    d.polygon([(x + w * 0.34, y + h * 0.38), (x + w * 0.4, y + h * 0.4),
+               (x + w * 0.36, y + h * 0.62), (x + w * 0.3, y + h * 0.6)],
+              fill=(230, 210, 170))
+    d.ellipse([x + w * 0.5 - 4, y + h * 0.45 - 4, x + w * 0.5 + 4, y + h * 0.45 + 4],
               fill=(176, 32, 32))
-    d.text((x + w * 0.5, y + h * 0.78), "720/9", font=F("DejaVuSans-Bold.ttf", 16),
-           fill=(255, 255, 255), anchor="ma")
+    d.rectangle([x + w * 0.7, y + h * 0.28, x + w * 0.88, y + h * 0.68],
+                fill=(18, 28, 44))
+    d.line([x + w * 0.73, y + h * 0.42, x + w * 0.85, y + h * 0.42],
+           fill=(255, 255, 255), width=2)
+    d.line([x + w * 0.73, y + h * 0.55, x + w * 0.85, y + h * 0.55],
+           fill=(255, 255, 255), width=2)
 
 
 def illo_f1(d, x, y, w, h):
@@ -374,14 +381,16 @@ def illo_f1(d, x, y, w, h):
 
 def illo_nba(d, x, y, w, h):
     d.rectangle([x, y, x + w, y + h], fill=(234, 110, 30))
-    cx, cy, r = x + w * 0.5, y + h * 0.48, h * 0.34
+    cx, cy, r = x + w * 0.38, y + h * 0.5, h * 0.3
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(160, 70, 10))
     d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(255, 255, 255), width=2)
     d.line([cx - r, cy, cx + r, cy], fill=(255, 255, 255), width=2)
     d.arc([cx - r, cy - r * 0.7, cx + r * 0.4, cy + r * 0.7], 270, 90,
           fill=(255, 255, 255), width=2)
-    d.text((cx, cy - 8), "50", font=F("DejaVuSans-Bold.ttf", 18),
-           fill=(255, 255, 255), anchor="ma")
+    d.rectangle([x + w * 0.72, y + h * 0.22, x + w * 0.78, y + h * 0.62],
+                fill=(255, 255, 255))
+    d.ellipse([x + w * 0.68, y + h * 0.58, x + w * 0.8, y + h * 0.68],
+              outline=(200, 60, 20), width=2)
 
 
 def illo_ship(d, x, y, w, h):
@@ -417,11 +426,11 @@ def illo_power(d, x, y, w, h):
 
 def illo_hospital(d, x, y, w, h):
     d.rectangle([x, y, x + w, y + h], fill=(240, 240, 235))
-    cx, cy = x + w * 0.5, y + h * 0.38
-    d.rectangle([cx - 16, cy - 5, cx + 16, cy + 5], fill=(176, 32, 32))
-    d.rectangle([cx - 5, cy - 16, cx + 5, cy + 16], fill=(176, 32, 32))
-    pts = [(0.06, 0.78), (0.3, 0.78), (0.38, 0.62), (0.46, 0.88),
-           (0.54, 0.66), (0.62, 0.78), (0.94, 0.78)]
+    cx, cy = x + w * 0.5, y + h * 0.45
+    d.rectangle([cx - 10, cy - 3.5, cx + 10, cy + 3.5], fill=(176, 32, 32))
+    d.rectangle([cx - 3.5, cy - 10, cx + 3.5, cy + 10], fill=(176, 32, 32))
+    pts = [(0.06, 0.85), (0.3, 0.85), (0.38, 0.8), (0.46, 0.9),
+           (0.54, 0.82), (0.62, 0.85), (0.94, 0.85)]
     d.line([(x + px * w, y + py * h) for px, py in pts], fill=(21, 128, 61), width=2)
 
 
@@ -448,7 +457,7 @@ def illo_flights(d, x, y, w, h):
     d.polygon([(cx - w * 0.28, cy), (cx - w * 0.2, cy - h * 0.18),
                (cx - w * 0.14, cy)], fill=(255, 255, 255))
     d.line([x, y + h * 0.88, x + w, y + h * 0.88], fill=(60, 60, 60), width=2)
-    rx, ry, rr = x + w * 0.82, y + h * 0.3, 11
+    rx, ry, rr = x + w * 0.82, y + h * 0.34, 9
     d.ellipse([rx - rr, ry - rr, rx + rr, ry + rr], outline=(176, 32, 32), width=3)
     d.line([rx - rr * 0.7, ry + rr * 0.7, rx + rr * 0.7, ry - rr * 0.7],
            fill=(176, 32, 32), width=3)
@@ -462,12 +471,12 @@ def illo_poison(d, x, y, w, h):
                 fill=(40, 30, 20))
     d.rectangle([bx + w * 0.04, y + h * 0.5, bx + w * 0.18, y + h * 0.72],
                 fill=(240, 230, 210))
-    tx, ty = x + w * 0.72, y + h * 0.42
-    d.polygon([(tx, ty - 14), (tx + 14, ty + 10), (tx - 14, ty + 10)],
+    tx, ty = x + w * 0.66, y + h * 0.42
+    d.polygon([(tx, ty - 11), (tx + 11, ty + 10), (tx - 11, ty + 10)],
               fill=(255, 220, 40))
     d.text((tx, ty - 4), "!", font=F("DejaVuSans-Bold.ttf", 13),
            fill=(20, 20, 20), anchor="ma")
-    d.text((x + w * 0.72, y + h * 0.72), "19", font=F("DejaVuSans-Bold.ttf", 16),
+    d.text((x + w * 0.88, y + h * 0.55), "19", font=F("DejaVuSans-Bold.ttf", 13),
            fill=(255, 255, 255), anchor="ma")
 
 
@@ -624,13 +633,13 @@ def render():
     ly = y + 4
     for i, s in enumerate(LEADS):
         x = COLX[i]
-        ILLOS[s["n"]](d, x, ly, CW, 56)
+        ILLOS[s["n"]](d, x, ly, CW, 48)
         tag_chip(d, x + 4, ly + 4, s["tag"], F_STAG)
         cert = s["cert"]
         cw = d.textlength(cert, font=F_STAG) + 10
         d.rectangle([x + CW - cw, ly + 4, x + CW, ly + 18], fill=NAVY)
         d.text((x + CW - cw + 5, ly + 6), cert, font=F_STAG, fill=(255, 255, 255))
-        ky = ly + 60
+        ky = ly + 52
         kicker_line(d, x, ky, s, F_KICK)
         hy = ky + 15
         for li, line in enumerate(wrap(d, s["head"], F_LEADH, CW, max_lines=2)):
@@ -638,7 +647,7 @@ def render():
         dy = hy + 46
         for li, line in enumerate(wrap(d, s["deck"], F_DECK, CW, max_lines=3)):
             d.text((x, dy + li * 12), line, font=F_DECK, fill=DARKGREY)
-    y = ly + 160
+    y = ly + 152
 
     y = section_rule(d, y)
 
@@ -648,18 +657,18 @@ def render():
         for c in range(3):
             s = MEDIUM[r * 3 + c]
             x = COLX[c]
-            ry = my + r * 94
-            ILLOS[s["n"]](d, x, ry, CW, 32)
+            ry = my + r * 100
+            ILLOS[s["n"]](d, x, ry, CW, 38)
             tag_chip(d, x + 4, ry + 4, s["tag"], F_STAG)
-            ky = ry + 36
+            ky = ry + 40
             kicker_line(d, x, ky, s, F_MKICK)
-            hy = ky + 14
+            hy = ky + 13
             for li, line in enumerate(wrap(d, s["head"], F_MHEAD, CW, max_lines=2)):
                 d.text((x, hy + li * 16), line, font=F_MHEAD, fill=INK)
-            dy = hy + 34
+            dy = hy + 32
             for line in wrap(d, s["deck"], F_MDECK, CW, max_lines=1):
                 d.text((x, dy), line, font=F_MDECK, fill=DARKGREY)
-    y = my + 2 * 94
+    y = my + 2 * 100
 
     # ---- 6 small stories, 2 rows x 3 ----
     sy = y + 2
@@ -667,24 +676,24 @@ def render():
         for c in range(3):
             s = SMALL[r * 3 + c]
             x = COLX[c]
-            ry = sy + r * 86
-            ILLOS[s["n"]](d, x, ry, CW, 26)
+            ry = sy + r * 92
+            ILLOS[s["n"]](d, x, ry, CW, 32)
             tag_chip(d, x + 4, ry + 4, s["tag"], F_STAG)
-            ky = ry + 30
+            ky = ry + 36
             kicker_line(d, x, ky, s, F_MKICK)
-            hy = ky + 14
+            hy = ky + 13
             for li, line in enumerate(wrap(d, s["head"], F_SHEAD, CW, max_lines=2)):
                 d.text((x, hy + li * 15), line, font=F_SHEAD, fill=INK)
-            dy = hy + 32
+            dy = hy + 30
             for line in wrap(d, s["deck"], F_SDECK, CW, max_lines=1):
                 d.text((x, dy), line, font=F_SDECK, fill=DARKGREY)
-    y = sy + 2 * 86
+    y = sy + 2 * 92
     y = section_rule(d, y)
 
     # ---- map + 21 more stories ----
     my = y + 4
     map_w = 296
-    map_h = 154
+    map_h = 138
     text_c(d, MX + 148, my, "WHERE IT HAPPENED", F_SECT, INK)
     draw_map(d, MX, my + 16, map_w, map_h)
     lx = MX + map_w + 12
@@ -696,7 +705,7 @@ def render():
         col = i // 7
         row = i % 7
         bx = colx2[col]
-        by = my + 16 + row * 21
+        by = my + 16 + row * 20
         full = "%d %s: %s (%s)" % (n, region, text, src)
         lines = wrap(d, full, F_BRIEF, colw2, max_lines=2)
         first = lines[0]
@@ -706,7 +715,7 @@ def render():
                font=F_BRIEF, fill=INK)
         if len(lines) > 1:
             d.text((bx, by + 11), lines[1], font=F_BRIEF, fill=INK)
-    y = my + 16 + 7 * 21 + 2
+    y = my + 16 + 7 * 20 + 2
     y = section_rule(d, y)
 
     # ---- DATE CHECK ----
@@ -716,12 +725,12 @@ def render():
     body = DATE_CHECK.split("\u2014", 1)[1].strip()
     for li, line in enumerate(wrap(d, body, F_DATET, W - 2 * MX - 128, max_lines=4)):
         d.text((MX + 118, y + 8 + li * 12), line, font=F_DATET, fill=INK)
-    y += 60
+    y += 58
 
     # ---- sources + certainty ----
     d.text((MX, y + 2), SOURCES, font=F_SRC, fill=GREY)
     d.text((MX, y + 13), CERTAINTY, font=F_SRC, fill=GREY)
-    y += 26
+    y += 24
 
     # ---- bottom navy bar ----
     d.rectangle([0, H - 24, W, H], fill=NAVY)
